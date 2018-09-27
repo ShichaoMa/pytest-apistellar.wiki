@@ -1,6 +1,9 @@
 使用apistellar创建一个新项目后，使用pycharm，我们如何轻松快速的运行单元测试呢，本教程用来介绍pycharm下的apistellar项目测试构建。
 
 ### 配置pytest
+配置选项
+![](https://github.com/ShichaoMa/pytest-apistellar/blob/master/resources/pycharm-perferance.png)
+
 点击pycharm最上方工具条运行倒三角右侧的下拉框，选择edit configurations，进入如下页，将working dir 配置成当前项目根目录
 
 ![](https://github.com/ShichaoMa/pytest-apistellar/blob/master/resources/pycharm%E9%85%8D%E7%BD%AE.png)
